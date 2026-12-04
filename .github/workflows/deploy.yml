@@ -9,7 +9,7 @@ jobs:
   terraform:
     runs-on: ubuntu-latest
     env:
-      AWS_ENDPOINT_URL_S3: https://rustfs-api.dev.mattglei.ch
+      AWS_ENDPOINT_URL_S3: https://s3.mattglei.ch
       AWS_EC2_METADATA_DISABLED: true
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}

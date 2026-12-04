@@ -5,7 +5,7 @@ terraform {
 
     region = "us-east-1"
     endpoints = {
-      s3 = "https://rustfs-api.lab.mattglei.ch"
+      s3 = "https://s3.mattglei.ch"
     }
 
     skip_credentials_validation = true
