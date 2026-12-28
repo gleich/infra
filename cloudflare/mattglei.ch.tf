@@ -59,15 +59,6 @@ resource "cloudflare_dns_record" "mattgleich_lcp" {
   zone_id = local.mattgleich_zone
 }
 
-resource "cloudflare_dns_record" "mattgleich_dashboard" {
-  content = local.lab_address
-  name    = "dashboard.mattglei.ch"
-  proxied = false
-  ttl     = 1
-  type    = "A"
-  zone_id = local.mattgleich_zone
-}
-
 resource "cloudflare_dns_record" "mattgleich_go" {
   content = local.lab_address
   name    = "go.mattglei.ch"
